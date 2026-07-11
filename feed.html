@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feed | Ecos da Rua</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="feed.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="WhatsApp_Image_2026-07-10_at_10.47.47-removebg-preview (1).png">
+</div>
+
+<nav>
+
+<a href="index.html">Início</a>
+
+<a href="feed.html">Feed</a>
+
+<a href="nova-denuncia.html">Nova denúncia</a>
+
+</nav>
+
+</header>
+
+<!-- Modal -->
+
+<div class="modal" id="modal">
+
+<div class="modal-box">
+
+<img src="img/logo.png">
+
+<h2>Denúncias Responsáveis</h2>
+
+<p>
+
+O Ecos da Rua é um espaço colaborativo.
+
+Toda denúncia deve ser feita com respeito, responsabilidade e foco na solução do problema.
+
+Não publique informações falsas ou ofensivas.
+
+</p>
+
+<button id="fecharModal">
+
+Entendi
+
+</button>
+
+</div>
+
+</div>
+
+<section class="feed-top">
+
+<h1>Feed de Denúncias</h1>
+
+<p>Acompanhe os problemas relatados pela comunidade.</p>
+
+<div class="acoes">
+
+<input
+type="text"
+placeholder="Pesquisar denúncia..."
+id="pesquisa">
+
+<select id="filtro">
+
+<option value="Todos">Todas</option>
+
+<option value="Infraestrutura">Infraestrutura</option>
+
+<option value="Iluminação">Iluminação</option>
+
+<option value="Limpeza">Limpeza</option>
+
+<option value="Meio Ambiente">Meio Ambiente</option>
+
+</select>
+
+</div>
+
+</section>
+
+<section>
+
+<div id="feed"></div>
+
+</section>
+
+<div class="toast" id="toast">
+
+Ação realizada.
+
+</div>
+
+<script src="feed.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nova Denúncia</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="form.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+<img src="WhatsApp_Image_2026-07-10_at_10.47.47-removebg-preview (1).png">
+</div>
+
+<nav>
+
+<a href="index.html">Início</a>
+<a href="feed.html">Feed</a>
+<a href="nova-denuncia.html">Nova denúncia</a>
+
+</nav>
+
+</header>
+
+<section class="banner-form">
+
+<div class="overlay">
+
+<h1>Nova Denúncia</h1>
+
+<p>
+
+Ajude sua cidade descrevendo o problema de forma respeitosa.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="formulario">
+
+<form id="form">
+
+<div class="campo">
+
+<label>Título</label>
+
+<input
+type="text"
+id="titulo"
+required>
+
+</div>
+
+<div class="campo">
+
+<label>Categoria</label>
+
+<select id="categoria">
+
+<option>Infraestrutura</option>
+
+<option>Iluminação</option>
+
+<option>Limpeza</option>
+
+<option>Meio Ambiente</option>
+
+<option>Trânsito</option>
+
+<option>Outros</option>
+
+</select>
+
+</div>
+
+<div class="campo">
+
+<label>Descrição</label>
+
+<textarea
+id="descricao"
+maxlength="350"
+required></textarea>
+
+<span id="contador">
+
+0 / 350
+
+</span>
+
+</div>
+
+<div class="campo">
+
+<label>Local</label>
+
+<input
+type="text"
+id="local"
+placeholder="Ex.: Rua das Flores">
+
+</div>
+
+<div class="campo">
+
+<label>Imagem</label>
+
+<input
+type="file"
+id="imagem"
+accept="image/*">
+
+<img id="preview">
+
+</div>
+
+<div class="campo switch">
+
+<label>Marcar como urgente</label>
+
+<input
+type="checkbox"
+id="urgente">
+
+</div>
+
+<button>
+
+Enviar denúncia
+
+</button>
+
+</form>
+
+</section>
+
+<div id="sucesso" class="modal-sucesso">
+
+<div class="box">
+
+<h2>✅ Denúncia enviada!</h2>
+
+<p>
+
+Obrigado por colaborar com a cidade.
+
+</p>
+
+<button onclick="window.location='feed.html'">
+
+Ir para o Feed
+
+</button>
+
+</div>
+
+</div>
+
+<script src="form.js"></script>
+
+</body>
+
+</html>
